@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "sniffdog",
   "displayName": "Sniffdog",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Fixes that prove they work. Claude's Kubernetes fixes are tested on a copy of the workload against an unchanged copy before they reach production, and untested changes to a live cluster are stopped.",
   "author": {
     "name": "Sniffdog",
