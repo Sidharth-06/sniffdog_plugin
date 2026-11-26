@@ -32,7 +32,7 @@ sniffdog referee promote <id>    # ship a proven fix (or open its pull request)
 2. In Claude Code:
 
    ```
-   /plugin marketplace add <github-owner>/sniffdog-claude-plugin
+   /plugin marketplace add Sidharth-06/sniffdog_plugin
    /plugin install sniffdog@sniffdog
    ```
 

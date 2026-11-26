@@ -4,16 +4,33 @@
   "displayName": "Sniffdog",
   "version": "0.1.0",
   "description": "Fixes that prove they work. Claude's Kubernetes fixes are tested on a copy of the workload against an unchanged copy before they reach production, and untested changes to a live cluster are stopped.",
-  "author": { "name": "Sniffdog", "email": "hello@sniffdog.dev", "url": "https://sniffdog.dev" },
+  "author": {
+    "name": "Sniffdog",
+    "email": "hello@sniffdog.dev",
+    "url": "https://sniffdog.dev"
+  },
   "homepage": "https://sniffdog.dev",
+  "repository": "https://github.com/Sidharth-06/sniffdog_plugin",
   "license": "LicenseRef-Sniffdog-Free-Use",
-  "keywords": ["kubernetes", "sre", "incident", "canary", "verification", "on-call"],
+  "keywords": [
+    "kubernetes",
+    "sre",
+    "incident",
+    "canary",
+    "verification",
+    "on-call"
+  ],
   "userConfig": {
     "guard": {
       "type": "string",
       "title": "Cluster guard",
       "description": "What happens when Claude runs a command that changes a live cluster. auto: fixes Sniffdog can test go to the referee; anything else asks you first. block: stop them all. ask: always ask you. off: no guard.",
-      "options": ["auto", "block", "ask", "off"],
+      "options": [
+        "auto",
+        "block",
+        "ask",
+        "off"
+      ],
       "default": "auto"
     },
     "agent_name": {
