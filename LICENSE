@@ -1,13 +1,20 @@
-Sniffdog Software License (free use)
+Sniffdog Software License (beta)
 
 Copyright (c) 2026 Sidharth Krishna K T. All rights reserved.
 
-Sniffdog is free to use. It is not open source. By installing or using it you agree to these terms.
+Sniffdog is free to use during its beta. It is not open source. By installing or using it you agree to
+these terms.
 
-1. Grant. You may install and use Sniffdog, at no charge, for any lawful purpose, including inside a
-   company and on production systems you operate.
+1. Grant. You may install and use Sniffdog, at no charge during the beta, for any lawful purpose,
+   including inside a company and on production systems you operate.
 
-2. Restrictions. You may not, and may not let anyone else:
+2. Beta and pricing. Sniffdog is in beta and may change, including in ways that are not backward
+   compatible. Paid plans may be introduced in the future to fund its maintenance and growth. If they
+   are, they will be published at https://sniffdog.dev/pricing at least 30 days before any charge
+   applies, together with any change to these terms. You will never be charged automatically: using a
+   paid plan requires you to choose it. If you do not, you may stop using Sniffdog at any time.
+
+3. Restrictions. You may not, and may not let anyone else:
    a. copy, distribute, sell, rent, lend or sublicense Sniffdog, or publish it, except that you may
       make copies for your own installations and backups;
    b. modify, translate or create derivative works of Sniffdog;
@@ -16,28 +23,29 @@ Sniffdog is free to use. It is not open source. By installing or using it you ag
    d. offer Sniffdog, or a product built on it, to third parties as a hosted or managed service;
    e. remove or change any notice of ownership.
 
-3. Ownership. Sniffdog, including its models, is licensed, not sold. All rights not granted here are
+4. Ownership. Sniffdog, including its models, is licensed, not sold. All rights not granted here are
    reserved.
 
-4. Third-party components. Sniffdog includes components from other authors under their own licenses.
+5. Third-party components. Sniffdog includes components from other authors under their own licenses.
    Those licenses, listed in THIRD_PARTY_NOTICES, govern those components and are not limited by these
    terms.
 
-5. Your data. Sniffdog runs where you install it. It does not send your cluster data, logs or fix
+6. Your data. Sniffdog runs where you install it. It does not send your cluster data, logs or fix
    history to us. If you configure a model provider, your requests go to that provider under its terms.
 
-6. No warranty. SNIFFDOG IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+7. No warranty. SNIFFDOG IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
    INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. You are
    responsible for the changes you approve on your systems.
 
-7. Limitation of liability. TO THE EXTENT THE LAW ALLOWS, THE AUTHOR IS NOT LIABLE FOR ANY INDIRECT,
+8. Limitation of liability. TO THE EXTENT THE LAW ALLOWS, THE AUTHOR IS NOT LIABLE FOR ANY INDIRECT,
    INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES, OR LOSS OF DATA, REVENUE OR PROFIT, ARISING FROM THE
    USE OF SNIFFDOG, EVEN IF ADVISED OF THEIR POSSIBILITY.
 
-8. Termination. These terms end automatically if you break them; you must then stop using and delete
-   Sniffdog. Sections 3, 4, 6 and 7 survive.
+9. Termination. These terms end automatically if you break them; you must then stop using and delete
+   Sniffdog. Sections 4, 5, 7 and 8 survive.
 
-9. Changes. Later versions may come with different terms. The terms that came with a version apply to
-   that version.
+10. Changes. These terms may be updated, for example when the beta ends or paid plans are introduced.
+    Updated terms are published at https://sniffdog.dev/terms at least 30 days before they take effect,
+    and apply to your use after that date.
 
 Questions: hello@sniffdog.dev

@@ -11,7 +11,7 @@
   },
   "homepage": "https://sniffdog.dev",
   "repository": "https://github.com/Sidharth-06/sniffdog_plugin",
-  "license": "LicenseRef-Sniffdog-Free-Use",
+  "license": "LicenseRef-Sniffdog-Beta",
   "keywords": [
     "kubernetes",
     "sre",

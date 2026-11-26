@@ -70,4 +70,5 @@ can't test the change on a copy, and you decide how to roll it out.
 
 ## License
 
-Sniffdog is free to use. It is not open source. See [LICENSE](LICENSE).
+Sniffdog is free to use during the beta. Paid plans may be introduced later, announced at least 30 days in
+advance at [sniffdog.dev/pricing](https://sniffdog.dev/pricing). It is not open source. See [LICENSE](LICENSE).
