@@ -30,8 +30,11 @@ these terms.
    Those licenses, listed in THIRD_PARTY_NOTICES, govern those components and are not limited by these
    terms.
 
-6. Your data. Sniffdog runs where you install it. It does not send your cluster data, logs or fix
-   history to us. If you configure a model provider, your requests go to that provider under its terms.
+6. Your data. Sniffdog runs where you install it. It does not send your cluster data, logs, prompts or
+   fix history to us. It sends the email you register with, and usage statistics: a random install ID,
+   the version, operating system and processor, and counts of sessions, fixes and verdicts. Set
+   SNIFFDOG_TELEMETRY=off to stop usage statistics. Details are at https://sniffdog.dev/privacy. If you
+   configure a model provider, your requests go to that provider under its terms.
 
 7. No warranty. SNIFFDOG IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
    INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. You are

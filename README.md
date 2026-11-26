@@ -48,8 +48,12 @@ sniffdog referee promote <id>    # ship a proven fix (or open its pull request)
    `sniffdog doctor --plugin`.
 
 Sniffdog uses your current kubeconfig context and finds the cluster's Prometheus by itself: there is no
-URL to set and nothing to port-forward. It needs no account, and Claude does the investigating, so the
-plugin needs no model key of its own.
+URL to set and nothing to port-forward. Claude does the investigating, so the plugin needs no model key of
+its own.
+
+Sniffdog never sends cluster data, logs or code. It reports usage statistics (version, operating system, and
+counts of sessions, fixes and verdicts), and the CLI asks for your email on its first run. Set
+`SNIFFDOG_TELEMETRY=off` to stop the statistics. Details: [sniffdog.dev/privacy](https://sniffdog.dev/privacy).
 
 ## Options
 
