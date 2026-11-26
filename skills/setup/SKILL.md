@@ -8,8 +8,13 @@ allowed-tools: Bash(sniffdog --version), Bash(sniffdog setup --show), Bash(kubec
 Check each item in order, stop at the first that fails, and tell the person exactly what to do.
 
 1. **Sniffdog is installed.** Run `sniffdog --version`. If the command isn't found, Sniffdog isn't
-   installed on this machine. It comes with early access: https://sniffdog.dev. After installing,
-   restart Claude Code so the sniffdog tools load.
+   installed on this machine. Offer to install it with the official installer, and run it only if the
+   person says yes:
+   - macOS or Linux: `curl -fsSL https://sniffdog.dev/install.sh | sh`
+   - Windows (PowerShell): `irm https://sniffdog.dev/install.ps1 | iex`
+
+   It downloads the compiled build for this machine, checks its SHA-256, and installs it with uv.
+   After installing, restart Claude Code so the sniffdog tools load.
 2. **The guard is installed.** Run `command -v sniffdog-guard` (on Windows, `where sniffdog-guard`).
    It ships with Sniffdog; if it's missing, the install is old: reinstall Sniffdog.
 3. **A cluster is reachable.** Run `kubectl config current-context`. Sniffdog uses the current

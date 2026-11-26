@@ -28,7 +28,14 @@ sniffdog referee promote <id>    # ship a proven fix (or open its pull request)
 
 ## Install
 
-1. Install Sniffdog (it comes with early access: https://sniffdog.dev). Check with `sniffdog --version`.
+1. Install Sniffdog:
+
+   ```
+   curl -fsSL https://sniffdog.dev/install.sh | sh     # macOS, Linux
+   irm https://sniffdog.dev/install.ps1 | iex         # Windows (PowerShell)
+   ```
+
+   It's a compiled build, checked against its SHA-256 before it installs. Check with `sniffdog --version`.
 2. In Claude Code:
 
    ```
