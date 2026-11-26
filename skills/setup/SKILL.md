@@ -2,30 +2,30 @@
 name: setup
 description: Check that Sniffdog is installed and connected, and fix what isn't. Use when the sniffdog tools are missing or failing, or the person asks how to set Sniffdog up in Claude Code.
 disable-model-invocation: true
-allowed-tools: Bash(sniffdog --version), Bash(sniffdog setup --show), Bash(kubectl config current-context), Bash(command -v sniffdog sniffdog-guard), Bash(where sniffdog)
+allowed-tools: Bash(sniffdog doctor --plugin), Bash(sniffdog --version)
 ---
 
-Check each item in order, stop at the first that fails, and tell the person exactly what to do.
+Run `sniffdog doctor --plugin` and tell the person what it found.
 
-1. **Sniffdog is installed.** Run `sniffdog --version`. If the command isn't found, Sniffdog isn't
-   installed on this machine. Offer to install it with the official installer, and run it only if the
-   person says yes:
-   - macOS or Linux: `curl -fsSL https://sniffdog.dev/install.sh | sh`
-   - Windows (PowerShell): `irm https://sniffdog.dev/install.ps1 | iex`
+- **The command isn't found.** Sniffdog isn't installed on this machine. Offer to install it with the
+  official installer, and run it only if the person says yes:
+  - macOS or Linux: `curl -fsSL https://sniffdog.dev/install.sh | sh`
+  - Windows (PowerShell): `irm https://sniffdog.dev/install.ps1 | iex`
 
-   It downloads the compiled build for this machine, checks its SHA-256, and installs it with uv.
-   After installing, restart Claude Code so the sniffdog tools load.
-2. **The guard is installed.** Run `command -v sniffdog-guard` (on Windows, `where sniffdog-guard`).
-   It ships with Sniffdog; if it's missing, the install is old: reinstall Sniffdog.
-3. **A cluster is reachable.** Run `kubectl config current-context`. Sniffdog uses the current
-   kubeconfig context. If there's none, the person needs to pick one with `kubectl config use-context`.
-4. **The tools are connected.** Check that the sniffdog MCP tools (`submit_fix`, `get_verdict`,
-   `scorecard`) are available to you. If not, ask the person to run `/mcp` and reconnect `sniffdog`.
+  It downloads the compiled build for this machine, checks its SHA-256, and installs it. After
+  installing, the person restarts Claude Code so the sniffdog tools load.
+- **A line starts with ✗.** That is something to fix, and the line under it says how. Relay it as it is.
+  These are steps for the person (connecting `kubectl` to a cluster, logging in to their cloud,
+  installing Prometheus), not for you to run.
+- **A line starts with ·.** Optional or informational. Mention it only if it explains a limit, such as
+  "can investigate, but can't create the copies a fix is tested on".
+- **Every line is ✓.** Check that the sniffdog tools (`submit_fix`, `get_verdict`, `scorecard`) are
+  available to you. If they aren't, ask the person to run `/mcp` and reconnect `sniffdog`.
 
-Model keys aren't needed for the plugin: Claude does the investigating. `sniffdog setup` (model
-provider and key) only matters if they also use `sniffdog chat` on its own.
+No model key is needed for the plugin: you do the investigating. Sniffdog finds the cluster from the
+current kubeconfig context, and finds its Prometheus by itself.
 
-End with one line per item: what passed, and the one thing to fix if anything failed. Then mention the
-plugin's options, which they can change with `/plugin` → sniffdog → configure:
+End with one line per check: what passed, and the one thing to fix if anything failed. Then mention the
+plugin's options, which they can change with `/plugin`, then sniffdog, then configure:
 - **Cluster guard**: auto (default), block, ask or off
 - **Team server URL** and **agent key**: only when the team runs a shared Sniffdog server

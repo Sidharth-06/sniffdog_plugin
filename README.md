@@ -43,10 +43,13 @@ sniffdog referee promote <id>    # ship a proven fix (or open its pull request)
    /plugin install sniffdog@sniffdog
    ```
 
-3. Run `/sniffdog:setup`.
+3. Run `/sniffdog:setup`. It checks the cluster connection, what your account may do there, and the
+   metrics, and says the one thing to do for anything missing. The same check from a terminal is
+   `sniffdog doctor --plugin`.
 
-Sniffdog uses your current kubeconfig context and needs no account. Claude does the investigating, so
-the plugin needs no model key of its own.
+Sniffdog uses your current kubeconfig context and finds the cluster's Prometheus by itself: there is no
+URL to set and nothing to port-forward. It needs no account, and Claude does the investigating, so the
+plugin needs no model key of its own.
 
 ## Options
 
