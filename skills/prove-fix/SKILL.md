@@ -7,8 +7,8 @@ argument-hint: "[what's wrong, e.g. checkout is OOMKilled in shop]"
 # Prove the fix before it ships
 
 A fix that looks right can still do nothing, or make things worse. Sniffdog tests it on a copy of the
-workload, next to an unchanged copy taking the same traffic, and reports what it actually did. Production
-changes only after a person approves a proven fix.
+workload, next to an unchanged copy, and reports what it actually did. Both copies take live traffic. The
+deployment itself changes only after a person approves a proven fix.
 
 $ARGUMENTS
 
@@ -70,9 +70,11 @@ change directly.
 Tell them, in this order:
 1. What you found and the change you submitted, in one or two sentences.
 2. The submission id, and the command to start the test: `sniffdog referee approve <id>`
-   (it runs on a copy; production isn't touched).
+   (it runs on a copy that takes live traffic; the deployment itself isn't changed).
+   If Sniffdog says the workload can't be copied safely, pass that on as it is: don't work around it.
 
-Never run `approve` or `promote` yourself. Those are the person's decisions.
+Never run `approve` or `promote` yourself. Those are the person's decisions, made at their own terminal:
+the commands refuse to run from an agent's shell.
 
 ## 6. Report the verdict
 
